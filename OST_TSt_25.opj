@@ -1,0 +1,177 @@
+(ExpressProject "OST_TSt_25"
+  (ProjectVersion "19981106")
+  (ProjectType "Analog or A/D Mixed Mode")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File "..\modele_a1_lib\irfr120npbf.lib"
+        (Type "Schematic Library"))
+      (File "..\modele_a1_lib\bzx84c10.lib"
+        (Type "Schematic Library"))
+      (File "..\modele_a1_lib\bzx84c8v2.lib"
+        (Type "Schematic Library"))
+      (File "..\modele_a1_lib\bzx84c6v8.lib"
+        (Type "Schematic Library"))
+      (File "..\modele_a1_lib\bzx84c6v2.lib"
+        (Type "Schematic Library"))
+      (File "..\modele_a1_lib\bzx84c5v6.lib"
+        (Type "Schematic Library"))
+      (File "..\modele_a1_lib\bzx84c5v1.lib"
+        (Type "Schematic Library"))
+      (File "..\modele_a1_lib\bzx84c2v7.lib"
+        (Type "Schematic Library"))
+      (File "..\modele_a1_lib\bc856b.lib"
+        (Type "Schematic Library"))
+      (File "..\modele_a1_lib\bc846b.lib"
+        (Type "Schematic Library"))
+      (File "..\modele_a1_lib\bc817-25.lib"
+        (Type "Schematic Library"))
+      (File "..\modele_a1_lib\bc807-25.lib"
+        (Type "Schematic Library"))
+      (File "..\modele_a1_lib\1n4148.lib"
+        (Type "Schematic Library")))
+    (NoModify)
+    (File "..\proiect.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (PSPICE_Regenerate_Netlist_Flag "FALSE")
+    (BOM_Scope "0")
+    (BOM_Mode "0")
+    (BOM_Report_File
+       "C:\Users\analu\OneDrive\Documents\Desktop\P2 CEF\OST_TST_25\OST_TST_25.BOM")
+    (BOM_Merge_Include "FALSE")
+    (BOM_Property_Combine_7.0 "{Item}\t{Quantity}\t{Reference}\t{Value}")
+    (BOM_Header "Item\tQuantity\tReference\tPart")
+    (BOM_Include_File
+       "C:\USERS\ANALU\ONEDRIVE\DOCUMENTS\DESKTOP\OST_TST_25\OST_TST_25.INC")
+    (BOM_Include_File_Combine_7.0 "{Item}\t{Quantity}\t{Reference}\t{Value}")
+    (BOM_One_Part_Per_Line "FALSE")
+    (Open_BOM_in_Excel "TRUE")
+    (BOM_View_Output "FALSE")
+    ("Create Allegro Netlist" "TRUE")
+    ("Allegro Netlist Directory" "allegro")
+    ("View Allegro Netlist Files" "FALSE")
+    ("Allegro Netlist Create DCF File" "FALSE")
+    ("Update Allegro Board" "TRUE")
+    ("Allegro Netlist Output Board File" "allegro\PROIECT3.brd")
+    ("Allegro Netlist Remove Etch" "FALSE")
+    ("Allegro Netlist Place Changed Component" "ALWAYS_REPLACE")
+    ("Allegro Netlist Open Board in Allegro" "ALLEGRO")
+    ("Allegro Setup Configuration File"
+       "C:\tools\allegro\signoise.run\cases.cfg,1")
+    ("Allegro Setup Backup Versions" "3")
+    ("Allegro Setup Output Warnings" "TRUE")
+    ("Allegro Setup Ignore Constraints" "FALSE")
+    ("Allegro Setup Part Type Length" "31")
+    ("Allegro Netlist Combine Property String" "PCB Footprint")
+    ("Allegro Netlist Ignore Fixed Property" "FALSE")
+    ("Allegro Netlist User Defined Property" "FALSE")
+    (Netlist_TAB "0"))
+  (Folder "Outputs"
+    (File ".\ost_tst_25-pspicefiles\schematic1\schematic1.net"
+      (Type "Report"))
+    (File ".\ost_tst_25.bom"
+      (Type "Report"))
+    (File "..\allegro\pstxnet.dat"
+      (Type "Report")
+      (DisplayName "pstxnet.dat"))
+    (File "..\allegro\pstxprt.dat"
+      (Type "Report")
+      (DisplayName "pstxprt.dat"))
+    (File "..\allegro\pstchip.dat"
+      (Type "Report")
+      (DisplayName "pstchip.dat")))
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles"
+      (ActiveProfile ".\ost_tst_25-pspicefiles\schematic1\tran.sim")
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\ost_tst_25-pspicefiles\schematic1\tran.sim"
+        (DisplayName "SCHEMATIC1-tran")
+        (Type "PSpice Profile")))
+    (Folder "Model Libraries"
+      (Sort User)
+      (File
+         "c:\users\analu\onedrive\documents\desktop\modele_a1_lib\irfr120npbf.lib"
+        (Type "Schematic Library"))
+      (File
+         "c:\users\analu\onedrive\documents\desktop\modele_a1_lib\bzx84c10.lib"
+        (Type "Schematic Library"))
+      (File
+         "c:\users\analu\onedrive\documents\desktop\modele_a1_lib\bzx84c8v2.lib"
+        (Type "Schematic Library"))
+      (File
+         "c:\users\analu\onedrive\documents\desktop\modele_a1_lib\bzx84c6v8.lib"
+        (Type "Schematic Library"))
+      (File
+         "c:\users\analu\onedrive\documents\desktop\modele_a1_lib\bzx84c6v2.lib"
+        (Type "Schematic Library"))
+      (File
+         "c:\users\analu\onedrive\documents\desktop\modele_a1_lib\bzx84c5v6.lib"
+        (Type "Schematic Library"))
+      (File
+         "c:\users\analu\onedrive\documents\desktop\modele_a1_lib\bzx84c5v1.lib"
+        (Type "Schematic Library"))
+      (File
+         "c:\users\analu\onedrive\documents\desktop\modele_a1_lib\bzx84c2v7.lib"
+        (Type "Schematic Library"))
+      (File
+         "c:\users\analu\onedrive\documents\desktop\modele_a1_lib\bc856b.lib"
+        (Type "Schematic Library"))
+      (File
+         "c:\users\analu\onedrive\documents\desktop\modele_a1_lib\bc846b.lib"
+        (Type "Schematic Library"))
+      (File
+         "c:\users\analu\onedrive\documents\desktop\modele_a1_lib\bc817-25.lib"
+        (Type "Schematic Library"))
+      (File
+         "c:\users\analu\onedrive\documents\desktop\modele_a1_lib\bc807-25.lib"
+        (Type "Schematic Library"))
+      (File
+         "c:\users\analu\onedrive\documents\desktop\modele_a1_lib\1n4148.lib"
+        (Type "Schematic Library")))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (DefaultLibraryBrowseDirectory "library\PSpice")
+  (PartMRUSelector)
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources"
+         "c:\users\analu\onedrive\documents\desktop\p2 cef\proiect.dsn")
+      (Path "Design Resources"
+         "c:\users\analu\onedrive\documents\desktop\p2 cef\proiect.dsn"
+         "SCHEMATIC1")
+      (Path "Design Resources" "Library")
+      (Path "Outputs")
+      (Path "PSpice Resources")
+      (Path "PSpice Resources" "Model Libraries")
+      (Path "PSpice Resources" "Simulation Profiles"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 0 200 0 413"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -8 -31 156 1331 156 480")
+        (Scroll "396 339")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path "C:\USERS\ANALU\ONEDRIVE\DOCUMENTS\DESKTOP\P2 CEF\PROIECT.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "PAGE1"))
+    (Doc
+      (Type "TextFile")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 78 1253 78 402"))
+      (Path
+         "c:\users\analu\onedrive\documents\desktop\p2 cef\ost_tst_25\ost_tst_25.bom")
+      (Scroll "0")))
+  (MPSSessionName "analu")
+  (LastUsedLibraryBrowseDirectory
+     "C:\Users\analu\OneDrive\Documents\Desktop\Modele_A1_lib")
+  (ISPCBBASICLICENSE "false"))
